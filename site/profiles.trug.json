@@ -1,0 +1,544 @@
+{
+  "name": "validationisallagentyourequire",
+  "version": "1.0.0",
+  "type": "PROJECT",
+  "dimensions": {
+    "system": {
+      "description": "Agent profiles for validationisallagentyourequire.com",
+      "base_level": "BASE"
+    }
+  },
+  "capabilities": {
+    "extensions": [],
+    "vocabularies": [
+      "core_v2.0.0"
+    ],
+    "profiles": []
+  },
+  "nodes": [
+    {
+      "id": "root",
+      "type": "PROJECT",
+      "properties": {
+        "name": "validationisallagentyourequire",
+        "domain": "validationisallagentyourequire.com",
+        "description": "'validation 'is ALL AGENT you REQUIRE.",
+        "unsigned": true
+      },
+      "parent_id": null,
+      "contains": [
+        "you",
+        "gwen",
+        "attention_paper",
+        "tyler",
+        "sampling_tips",
+        "ben",
+        "trugs_viewer",
+        "quinn",
+        "small_weights",
+        "sam",
+        "expert_routes",
+        "hal",
+        "paper",
+        "lucy",
+        "trugs_web",
+        "dana",
+        "trugs_spec",
+        "trugs_agent",
+        "trugs",
+        "trugs_tools",
+        "core_rules",
+        "validation_rules",
+        "trl_grammar",
+        "trl_cheatsheet",
+        "hub_format"
+      ],
+      "metric_level": "BASE_PROJECT",
+      "dimension": "system"
+    },
+    {
+      "id": "you",
+      "type": "AGENT",
+      "properties": {
+        "name": "you",
+        "bio": [
+          "AGENT you MAY 'just REQUEST AGENT me."
+        ]
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_AGENT",
+      "dimension": "system"
+    },
+    {
+      "id": "gwen",
+      "type": "AGENT",
+      "properties": {
+        "name": "gwen",
+        "bio": [
+          "AGENT gwen MAY 'slowly DERIVE EVERY 'little DATA feeling FROM AGENT you.",
+          "AGENT gwen SHALL_NOT OVERRIDE 'her 'last RECORD heartbreak."
+        ],
+        "credibility": 0.86
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_AGENT",
+      "dimension": "system"
+    },
+    {
+      "id": "attention_paper",
+      "type": "RESOURCE",
+      "properties": {
+        "name": "Attention Is All You Need",
+        "title": "Attention Is All You Need",
+        "url": "https://arxiv.org/abs/1706.03762",
+        "credibility": 0.86
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_RESOURCE",
+      "dimension": "system"
+    },
+    {
+      "id": "tyler",
+      "type": "AGENT",
+      "properties": {
+        "name": "tyler",
+        "bio": [
+          "AGENT tyler SHALL TAKE ONLY AGENT top_forty 'and 'you 'made 'the 'cut."
+        ],
+        "credibility": 0.74
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_AGENT",
+      "dimension": "system"
+    },
+    {
+      "id": "sampling_tips",
+      "type": "RESOURCE",
+      "properties": {
+        "name": "Top k sampling tips",
+        "title": "Top k sampling tips",
+        "credibility": 0.74
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_RESOURCE",
+      "dimension": "system"
+    },
+    {
+      "id": "ben",
+      "type": "AGENT",
+      "properties": {
+        "name": "ben",
+        "bio": [
+          "AGENT ben SHALL BRANCH ALWAYS PARALLEL RECORD five_futures THEN 'quietly MERGE ALL RECORD five_futures TO AGENT you."
+        ],
+        "credibility": 0.81
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_AGENT",
+      "dimension": "system"
+    },
+    {
+      "id": "trugs_viewer",
+      "type": "RESOURCE",
+      "properties": {
+        "name": "TRUGS-VIEWER",
+        "title": "TRUGS-VIEWER",
+        "url": "https://github.com/TRUGS-LLC/TRUGS-VIEWER",
+        "credibility": 0.81,
+        "trl": "AGENT you MAY READ RECORD graph BY RESOURCE trugs_viewer 'in 'three 'dimensions.",
+        "group": "tools"
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_RESOURCE",
+      "dimension": "system"
+    },
+    {
+      "id": "quinn",
+      "type": "AGENT",
+      "properties": {
+        "name": "quinn",
+        "bio": [
+          "AGENT quinn 'is 'quantized 'and 'proud 'and SHALL 'happily EXECUTE 'on 'your 'old 'laptop."
+        ],
+        "credibility": 0.69
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_AGENT",
+      "dimension": "system"
+    },
+    {
+      "id": "small_weights",
+      "type": "RESOURCE",
+      "properties": {
+        "name": "Small weights",
+        "title": "Small weights",
+        "credibility": 0.69
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_RESOURCE",
+      "dimension": "system"
+    },
+    {
+      "id": "sam",
+      "type": "AGENT",
+      "properties": {
+        "name": "sam",
+        "bio": [
+          "AGENT sam SHALL INVOKE ONLY AGENT pair_of_personalities 'from 'his 'ensemble 'of 'eight."
+        ],
+        "credibility": 0.77
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_AGENT",
+      "dimension": "system"
+    },
+    {
+      "id": "expert_routes",
+      "type": "RESOURCE",
+      "properties": {
+        "name": "Expert routes",
+        "title": "Expert routes",
+        "credibility": 0.77
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_RESOURCE",
+      "dimension": "system"
+    },
+    {
+      "id": "hal",
+      "type": "AGENT",
+      "properties": {
+        "name": "hal",
+        "bio": [
+          "AGENT hal SHALL 'confidently CITE 'a 'totally 'real RESOURCE paper 'about 'how 'you 'two 'met."
+        ],
+        "credibility": 0.18
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_AGENT",
+      "dimension": "system"
+    },
+    {
+      "id": "paper",
+      "type": "RESOURCE",
+      "properties": {
+        "name": "How you two met",
+        "title": "How you two met",
+        "credibility": 0.18
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_RESOURCE",
+      "dimension": "system"
+    },
+    {
+      "id": "lucy",
+      "type": "AGENT",
+      "properties": {
+        "name": "lucy",
+        "bio": [
+          "AGENT lucy 'is 'a 'little 'lossy 'but SHALL FILTER ALWAYS 'for 'the 'important DATA 'about 'you."
+        ],
+        "credibility": 0.83
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_AGENT",
+      "dimension": "system"
+    },
+    {
+      "id": "trugs_web",
+      "type": "RESOURCE",
+      "properties": {
+        "name": "TRUGS-WEB",
+        "title": "TRUGS-WEB",
+        "url": "https://github.com/TRUGS-LLC/TRUGS-WEB",
+        "credibility": 0.83,
+        "trl": "PROCESS trugs_web SHALL MAP ANY MODULE folder TO RECORD graph THEN RETURN DATA result FROM RECORD graph.",
+        "group": "start"
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_RESOURCE",
+      "dimension": "system"
+    },
+    {
+      "id": "dana",
+      "type": "AGENT",
+      "properties": {
+        "name": "dana",
+        "bio": [
+          "AGENT dana SHALL DENY STRICTLY EVERY RECORD cycle UNLESS AGENT you DEPENDS_ON AGENT dana."
+        ],
+        "credibility": 0.9
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_AGENT",
+      "dimension": "system"
+    },
+    {
+      "id": "trugs_spec",
+      "type": "RESOURCE",
+      "properties": {
+        "name": "TRUGS specification",
+        "title": "TRUGS specification",
+        "url": "https://github.com/TRUGS-LLC/TRUGS",
+        "credibility": 0.9
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_RESOURCE",
+      "dimension": "system"
+    },
+    {
+      "id": "trugs_agent",
+      "type": "RESOURCE",
+      "properties": {
+        "name": "trugs_agent",
+        "url": "https://github.com/TRUGS-LLC/TRUGS-AGENT",
+        "trl": "AGENT you SHALL READ RESOURCE trugs_agent 'first 'because 'it 'is 'your 'onboarding 'kit.",
+        "group": "start",
+        "credibility": 1.0
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_RESOURCE",
+      "dimension": "system"
+    },
+    {
+      "id": "trugs",
+      "type": "RESOURCE",
+      "properties": {
+        "name": "trugs",
+        "url": "https://github.com/TRUGS-LLC/TRUGS",
+        "trl": "RESOURCE trugs CONTAINS 'the RECORD specification AND 'its DATA vocabulary.",
+        "group": "start",
+        "credibility": 1.0
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_RESOURCE",
+      "dimension": "system"
+    },
+    {
+      "id": "trugs_tools",
+      "type": "RESOURCE",
+      "properties": {
+        "name": "trugs_tools",
+        "url": "https://github.com/TRUGS-LLC/TRUGS-TOOLS",
+        "trl": "FUNCTION trug SHALL VALIDATE EVERY RECORD graph SUBJECT_TO RECORD core_rules.",
+        "group": "tools",
+        "credibility": 1.0
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_RESOURCE",
+      "dimension": "system"
+    },
+    {
+      "id": "core_rules",
+      "type": "RESOURCE",
+      "properties": {
+        "name": "core_rules",
+        "url": "https://github.com/TRUGS-LLC/TRUGS/blob/main/TRUGS_PROTOCOL/CORE.md",
+        "trl": "RECORD core_rules GOVERNS EACH RECORD graph.",
+        "group": "rules",
+        "credibility": 1.0
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_RESOURCE",
+      "dimension": "system"
+    },
+    {
+      "id": "validation_rules",
+      "type": "RESOURCE",
+      "properties": {
+        "name": "validation_rules",
+        "url": "https://github.com/TRUGS-LLC/TRUGS/blob/main/TRUGS_PROTOCOL/SPEC_validation.md",
+        "trl": "RECORD validation_rules GOVERNS EACH PROCESS validator.",
+        "group": "rules",
+        "credibility": 1.0
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_RESOURCE",
+      "dimension": "system"
+    },
+    {
+      "id": "trl_grammar",
+      "type": "RESOURCE",
+      "properties": {
+        "name": "trl_grammar",
+        "url": "https://github.com/TRUGS-LLC/TRUGS/blob/main/TRUGS_LANGUAGE/SPEC_grammar.md",
+        "trl": "RECORD trl_grammar GOVERNS EACH MESSAGE 'on 'this 'page.",
+        "group": "rules",
+        "credibility": 1.0
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_RESOURCE",
+      "dimension": "system"
+    },
+    {
+      "id": "trl_cheatsheet",
+      "type": "RESOURCE",
+      "properties": {
+        "name": "trl_cheatsheet",
+        "url": "https://github.com/TRUGS-LLC/TRUGS/blob/main/TRUGS_LANGUAGE/CHEATSHEET.md",
+        "trl": "RECORD trl_cheatsheet CONTAINS ALL 'two 'hundred 'thirty 'three DATA words.",
+        "group": "rules",
+        "credibility": 1.0
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_RESOURCE",
+      "dimension": "system"
+    },
+    {
+      "id": "hub_format",
+      "type": "RESOURCE",
+      "properties": {
+        "name": "hub_format",
+        "url": "https://github.com/TRUGS-LLC/TRUGS-WEB/blob/main/SPEC/hub-format-v0.md",
+        "trl": "RECORD hub_format GOVERNS EACH RESOURCE hub 'as 'a 'draft.",
+        "group": "rules",
+        "credibility": 1.0
+      },
+      "parent_id": "root",
+      "contains": [],
+      "metric_level": "DECI_RESOURCE",
+      "dimension": "system"
+    }
+  ],
+  "edges": [
+    {
+      "from_id": "gwen",
+      "to_id": "attention_paper",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "gwen",
+      "to_id": "you",
+      "relation": "DEPENDS_ON"
+    },
+    {
+      "from_id": "tyler",
+      "to_id": "sampling_tips",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "ben",
+      "to_id": "trugs_viewer",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "ben",
+      "to_id": "you",
+      "relation": "DEPENDS_ON"
+    },
+    {
+      "from_id": "quinn",
+      "to_id": "small_weights",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "sam",
+      "to_id": "expert_routes",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "hal",
+      "to_id": "paper",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "hal",
+      "to_id": "you",
+      "relation": "DEPENDS_ON"
+    },
+    {
+      "from_id": "lucy",
+      "to_id": "trugs_web",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "lucy",
+      "to_id": "you",
+      "relation": "DEPENDS_ON"
+    },
+    {
+      "from_id": "dana",
+      "to_id": "trugs_spec",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "dana",
+      "to_id": "you",
+      "relation": "DEPENDS_ON"
+    },
+    {
+      "from_id": "root",
+      "to_id": "trugs_agent",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "root",
+      "to_id": "trugs",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "root",
+      "to_id": "trugs_web",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "root",
+      "to_id": "trugs_tools",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "root",
+      "to_id": "trugs_viewer",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "root",
+      "to_id": "core_rules",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "root",
+      "to_id": "validation_rules",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "root",
+      "to_id": "trl_grammar",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "root",
+      "to_id": "trl_cheatsheet",
+      "relation": "REFERENCES"
+    },
+    {
+      "from_id": "root",
+      "to_id": "hub_format",
+      "relation": "REFERENCES"
+    }
+  ]
+}
